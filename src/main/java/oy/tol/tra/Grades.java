@@ -31,13 +31,14 @@ public class Grades {
        5. Fix the issue.
        6. Transform the algorithm to <strong>use</strong> the generic one from Algorithms.java, as instructed in the readme file.
       */
-      int i = 0;
-      while (i <= grades.length/2) {
-         int temp = grades[i];
-         grades[i] = grades[grades.length-i-1];
-         grades[grades.length-i-1] = temp;
-         i++;
-     }
+      
+      Algorithms.reverse(grades);
+      
+      // for (int i = 0, j = grades.length-1; i < j; i++, j--) {
+      //    int temp = grades[i];
+      //    grades[i] = grades[j];
+      //    grades[j] = temp;
+      // }
    }
 
    /**
@@ -52,15 +53,19 @@ public class Grades {
        5. Fix the issue.
        6. Transform the algorithm to <strong>use</strong> the generic one from Algorithms.java as instructed in the readme file.
       */
-      int i = grades.length-1;
-      while (i > 0) {
-         if (grades[i] < grades[i-1]) {
-            int tmp = grades[i];
-            grades[i] = grades[i-1];
-            grades[i-1] = tmp;
-         }
-         i--;
-      }
+      Algorithms.sort(grades);
+
+      // int tmp = 0;
+      // while (tmp != Integer.MAX_VALUE) {
+      //    tmp = Integer.MAX_VALUE;
+      //    for (int i = 0; i < grades.length-1; i++) {
+      //       if (grades[i] > grades[i+1]) {
+      //          tmp = grades[i+1];
+      //          grades[i+1] = grades[i];
+      //          grades[i] = tmp;
+      //       }
+      //    }
+      // }
    }
 
    /**
